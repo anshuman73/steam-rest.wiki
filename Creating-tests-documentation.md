@@ -1,15 +1,23 @@
-# Creating Tests for the Community Calendar API
+# Creating Tests for the Steam-Rest API
 
-The community-calendar project uses [FrisbyJS](http://frisbyjs.com/) to test the API. It is run through [Jasmine](http://jasmine.github.io/) and is based on [nodejs](http://nodejs.org/).
+The Steam-Rest project uses [FrisbyJS](http://frisbyjs.com/) to test the API. It is run through [Jasmine](http://jasmine.github.io/) and is based on [nodejs](http://nodejs.org/).
 
 How to properly create a test for the API has been described in the following steps - 
 
-### Step 1 - Clone the repository
+## Step 1 - Get the repository
 
-Fork the repo from Github and then clone the forked repository on you computer using
+### Step 1.1 - Fork the repository
+
+Login with Github and then visit https://github.com/societyserver/steam-rest
+
+Click "Fork" on the Top-Right Corner of the Repo.
+
+### Step 1.2 - Clone the Repo
+
+Clone the forked repository on you computer using
 
 ```
-git clone https://github.com/[YourUsername]/community-calendar.git
+git clone https://github.com/[YourUsername]/steam-rest.git
 ```
 
 ### Step 2 - Install Node.js
